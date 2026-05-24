@@ -1,0 +1,49 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Dataset folders
+train/
+valid/
+test/
+dataset_*/
+semantic_style_review*/
+preview/
+preview_all/
+
+# YOLO / training outputs
+runs/
+weights/
+*.pt
+*.onnx
+*.engine
+*.tflite
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Secrets
+.env
+*.env
+secrets.json
+credentials.json
+api_key.txt
+roboflow_key.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
